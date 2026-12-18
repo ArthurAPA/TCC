@@ -3,7 +3,7 @@
 </p>
 
 
-# Contador de Objetos com YOLOv8 — TCC
+# C.I.A.V. — Câmera Inteligente de Automação e Visão
 
 Sistema de visão computacional que detecta, rastreia e conta em tempo real três objetos: **Arduino**, **Protoboard** e **Chave de fenda**. As detecções são gravadas em um banco SQLite e exportadas para um relatório em Excel.
 
