@@ -7,8 +7,8 @@
 
 Sistema de visão computacional que detecta, rastreia e conta em tempo real três objetos: **Arduino**, **Protoboard** e **Chave de fenda**. As detecções são gravadas em um banco SQLite e exportadas para um relatório em Excel.
 
-> Trabalho de Conclusão de Curso — Automação Industrial, Etec Júlio De Mesquita, 2026
-> Autores: Arthur Pavan Andre, Brayan veiga dos Anjos, Gabriel Van-Dal Sant'Ana, Gustavo Jeferson Camillo, João Victor Marcelane, Murilo Ribeiro Postal e Rafael Guerra Caetano ·
+> Trabalho de Conclusão de Curso — Automação Industrial, Etec Júlio de Mesquita, 2026
+> Autores: Arthur Pavan Andre, Brayan Veiga dos Anjos, Gabriel Van-Dal Sant'Ana, Gustavo Jeferson Camillo, João Victor Marcelane, Murilo Ribeiro Postal e Rafael Guerra Caetano ·
 > Orientadores: Carlos Rogerio Rossi e Fernando Jose Aldecoa
 
 <!-- Colocar aqui uma imagem ou GIF do sistema funcionando: -->
@@ -119,11 +119,11 @@ Antes de rodar, ajuste os caminhos no topo de cada script. O treino usa o `yolov
 
 ## Limitações
 
-- É recomendado de que a superfície seja plana e de cores neutras diferente das cores do objeto, caso contrário pode haver variações do resultado
-- Numero limitado de objetos que a IA reconhece, mas que pode ser aumentado com mais treinamento
+- É recomendado que a superfície seja plana e de cores neutras diferente das cores do objeto, caso contrário pode haver variações do resultado
+- Número limitado de objetos que a IA reconhece, mas que pode ser aumentado com mais treinamento
 
 ## Próximos passos
-- Atualização em tempo real dos valores diretamente no dashboars
+- Atualização em tempo real dos valores diretamente no dashboard
 - Aumentar o número de objetos que a IA é capaz de reconhecer
 
 
