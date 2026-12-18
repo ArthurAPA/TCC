@@ -129,4 +129,4 @@ Antes de rodar, ajuste os caminhos no topo de cada script. O treino usa o `yolov
 
 ## Licença
 
-Este projeto é distribuído sob a licença AGPL-3.0 (ver LICENSE), compatível com o Ultralytics YOLOv8.
+Este projeto é distribuído sob a licença [AGPL-3.0](LICENSE), compatível com o [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), que também usa AGPL-3.0.
