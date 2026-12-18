@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ArthurAPA/TCC/blob/main/Logotipo%20futurista%20C.I.A.V.%20em%20azul%20e%20branco.png" alt="Logo" width="500">
+  <img src="docs/logo.png" alt="Logotipo C.I.A.V." width="500">
 </p>
 
 
@@ -111,10 +111,10 @@ Antes de rodar, ajuste os caminhos no topo de cada script. O treino usa o `yolov
 ## Gráficos
 
 <p align="center">
-  <img src="https://github.com/ArthurAPA/TCC/blob/main/confusion_matrix_normalized.png" alt="Logo" width="500">
+  <img src="docs/confusion_matrix_normalized.png" alt="Matriz de confusão normalizada" width="500">
 </p>
 <p align="center">
-  <img src="https://github.com/ArthurAPA/TCC/blob/main/results.png" alt="Logo" width="500">
+  <img src="docs/results.png" alt="Curvas de treinamento e métricas" width="500">
 </p>
 
 ## Limitações
