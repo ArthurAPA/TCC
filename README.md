@@ -8,8 +8,10 @@
 Sistema de visão computacional que detecta, rastreia e conta em tempo real três objetos: **Arduino**, **Protoboard** e **Chave de fenda**. As detecções são gravadas em um banco SQLite e exportadas para um relatório em Excel.
 
 > Trabalho de Conclusão de Curso — Automação Industrial, Etec Júlio de Mesquita, 2026
-> Autores: Arthur Pavan Andre, Brayan Veiga dos Anjos, Gabriel Van-Dal Sant'Ana, Gustavo Jeferson Camillo, João Victor Marcelane, Murilo Ribeiro Postal e Rafael Guerra Caetano ·
-> Orientadores: Carlos Rogerio Rossi e Fernando Jose Aldecoa
+>
+> **Autores:** Arthur Pavan Andre, Brayan Veiga dos Anjos, Gabriel Van-Dal Sant'Ana, Gustavo Jeferson Camillo, João Victor Marcelane, Murilo Ribeiro Postal e Rafael Guerra Caetano
+>
+> **Orientadores:** Carlos Rogerio Rossi e Fernando Jose Aldecoa
 
 <!-- Colocar aqui uma imagem ou GIF do sistema funcionando: -->
 <!-- ![Demonstração](docs/demo.gif) -->
