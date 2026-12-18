@@ -5,7 +5,7 @@
 
 # C.I.A.V. — Câmera Inteligente de Automação e Visão
 
-Sistema de visão computacional que detecta, rastreia e conta em tempo real três objetos: **Arduino**, **Protoboard** e **Chave de fenda**. As detecções são gravadas em um banco SQLite e exportadas para um relatório em Excel.
+Sistema de visão computacional que detecta, rastreia e conta em tempo real três objetos: **Arduino**, **Protoboard** e **Chave de fenda**. As detecções são gravadas em um banco SQLite e exportadas para um relatório em uma tabela Excel.
 
 > Trabalho de Conclusão de Curso — Automação Industrial, Etec Júlio de Mesquita, 2026
 >
